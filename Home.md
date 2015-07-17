@@ -10,7 +10,7 @@ Selon les cas, le workflow se divise en plusieurs étapes:
 * step 2: elle va mettre en relation les personnes (agents foaf) avec les publications (référencées dans Zotero)
 ** Agents_ext.owl: pour chaque agent foaf, ce fichier dresse la liste de ses publications (sur la base du fichier Zotero fournit en entrée),
 ** mes_agents.rdf:
-** Biblio_ext.rdf:
+** Biblio_ext.rdf: pour chaque référence bibliographique ce fichier conserve les propriétés Dublin Core avec les URIs Foaf des auteurs reconnus dans la liste de contacts fournie en entrée,
 ** Zotero.rdf ??:
 * step 3 (Potentiel_keywords.java ??):
 ** ne_pas_annoter.txt
