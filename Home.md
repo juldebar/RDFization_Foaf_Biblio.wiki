@@ -1,3 +1,6 @@
+![Schéma générale](http://mdst-macroes.ird.fr/documentation/RDFization_Foaf_Biblio/jimmy.svg)
+
+
 On peut avoir deux cas:
 * soit il n'existe aucun triplet RDF et on va devoir en créer à partir de sources existantes où les données sont stockées dans d'autres formats.
 * soit il existe déjà des triplets RDF qui décrivent ressources, agents, éléments du domaine qui sont plus ou moins liés.
